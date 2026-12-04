@@ -1,3 +1,4 @@
+
 # Snake Game in MIPS Assembly
 
 A multi-level Snake game written entirely in MIPS Assembly. It runs in the MARS simulator and draws to the Keypad and LED Display Simulator tool.
@@ -61,3 +62,4 @@ The snake can't turn straight back into itself, so pressing the opposite directi
 ## Credits
 
 Written by Amanee Patterson for a University of Pittsburgh computer science course. The display driver (`display_2264_1103.asm`) was provided with the course materials.
+
